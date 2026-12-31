@@ -1,0 +1,6 @@
+{
+  "name": "NourishLedger",
+  "description": "Self-contained Diet Plan Designer & Maintenance Hub with Mifflin-St Jeor calculator, 7-day meal builder, smart swaps, 68-food database, daily tracker, weight trend chart, grocery list, and local JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
